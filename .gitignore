@@ -1,0 +1,24 @@
+# Compiled APK outputs & signatures (keep binaries and keystores out of Git)
+*.apk
+*.idsig
+*.keystore
+*.jks
+.signing/
+
+# Secrets & local environment
+.env
+.env.*
+local.properties
+
+# Temporary build directories
+.build_tmp/
+
+# Raw decoded APK / jadx reference dumps (large 3rd-party SDKs & R8-obfuscated folders)
+apktool/
+src/
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

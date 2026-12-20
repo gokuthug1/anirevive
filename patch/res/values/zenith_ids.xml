@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <id name="zenithBtnAvatarUpload" />
+    <id name="zenithBtnAvatarUrl" />
+    <id name="zenithCaptionRow" />
+    <id name="zenithCaptionValue" />
+    <id name="zenithLabelCast" />
+    <id name="zenithLayoutAvatarActions" />
+    <id name="zenithSwitchCast" />
+    <id name="zenithLabelDisableTapSeek" />
+    <id name="zenithSwitchDisableTapSeek" />
+    <id name="zenithDefaultServerRow" />
+    <id name="zenithDefaultServerValue" />
+    <!-- public.xml assignments:
+    <public type="id" name="zenithBtnAvatarUpload" id="0x7f0a0459" />
+    <public type="id" name="zenithBtnAvatarUrl" id="0x7f0a045a" />
+    <public type="id" name="zenithCaptionRow" id="0x7f0a045b" />
+    <public type="id" name="zenithCaptionValue" id="0x7f0a045c" />
+    <public type="id" name="zenithLabelCast" id="0x7f0a045d" />
+    <public type="id" name="zenithLayoutAvatarActions" id="0x7f0a045e" />
+    <public type="id" name="zenithSwitchCast" id="0x7f0a045f" />
+    <public type="id" name="zenithLabelDisableTapSeek" id="0x7f0a0460" />
+    <public type="id" name="zenithSwitchDisableTapSeek" id="0x7f0a0461" />
+    <public type="id" name="zenithDefaultServerRow" id="0x7f0a0462" />
+    <public type="id" name="zenithDefaultServerValue" id="0x7f0a0463" />
+    -->
+</resources>
